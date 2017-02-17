@@ -1,7 +1,7 @@
 
 Target Platform
 
-- Desktop 16:9 Screen
+- Desktop 16:9 Screen. Users will be using a web browser on their desktop to play this game.
 
 Target User
 
