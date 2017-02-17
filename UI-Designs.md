@@ -16,6 +16,14 @@ Rey Pocius
 
 Final UI Design: Paper Prototype
 
+Regular
+![](http://imgur.com/PszEHDA.jpg)
+
+Blank
+![](http://imgur.com/w8lEzGI.jpg)
+
+Error
+![](http://imgur.com/Zr9HqEl.jpg)
 
 
 
