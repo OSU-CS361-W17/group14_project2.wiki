@@ -11,7 +11,7 @@
 Rey Pocius
 
 ![](http://imgur.com/YY0R3lE.jpg)
-
+Selected design has check next to it
 ![](http://imgur.com/TXB22W4.jpg)
 
 Final UI Design: Paper Prototype
