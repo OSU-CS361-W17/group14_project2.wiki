@@ -10,9 +10,9 @@
 
 Rey Pocius
 
-![](http://imgur.com/YY0R3lE)
+![](http://imgur.com/YY0R3lE.jpg)
 
-![](http://imgur.com/TXB22W4)
+![](http://imgur.com/TXB22W4.jpg)
 
 Final UI Design: Paper Prototype
 
