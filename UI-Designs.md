@@ -1,3 +1,3 @@
-![](http://imgur.com/a/GcLAr)
+![](http://i.imgur.com/XPHDw1v.jpg)
 
-![](http://imgur.com/a/hz2Eq)
+![](http://i.imgur.com/p4Zz7oY.jpg)
