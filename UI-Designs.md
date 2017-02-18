@@ -8,6 +8,8 @@
 
 ![](http://i.imgur.com/p87LxG1.jpg)
 
+Julian Weisbord
+![](https://github.com/OSU-CS361-W17/group14_project2/blob/master/imgs/IMG_20170217_162829.jpg)
 Rey Pocius
 
 ![](http://imgur.com/YY0R3lE.jpg)
